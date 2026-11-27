@@ -1,0 +1,4 @@
+POST /api/v1/patients 200 26ms
+GET /api/v1/patients/1 200 1ms
+PUT /api/v1/patients/1 200 1ms
+DELETE /api/v1/patients/1 200 1ms
